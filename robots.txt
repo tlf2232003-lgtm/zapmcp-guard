@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tlf2232003-lgtm.github.io/zapmcp-guard/sitemap.xml
